@@ -35,6 +35,7 @@ O coach **não dá conselho, não interpreta e não escreve a significância por
 | `Bora preencher minha ficha dos 5%` | Começa a sessão. |
 | `Modo questionário` | Ele manda, numa mensagem só, a lista numerada do que falta. Você responde pelo número. Ótimo para quem está sem tempo. |
 | `Fecha a ficha` | Gera a ficha final. |
+| `Modo desabafo` | Escuta livre, sem garimpo; diga `pronto` para organizar suas palavras e decidir se quer aprofundar. |
 | `Regras` | Se ele começar a interpretar ou fazer várias perguntas de uma vez, isto o coloca de volta nos trilhos. |
 
 ---
@@ -70,6 +71,14 @@ Funciona em qualquer plano que tenha **Projetos**.
 3. Cole todo o conteúdo de `instrucoes-coach-5porcento.md` como primeira mensagem e envie.
 
 ---
+
+## Piloto do Modo desabafo e feedback
+
+Para testar, use as instruções desta branch em um projeto ou chat com acesso ao template HTML. Diga `Modo desabafo`, fale sem obrigação de estruturar e encerre com `pronto`. O coach organizará o material sem interpretar e perguntará se deseja retomar o garimpo.
+
+Após a ficha, o feedback é opcional. O coach pode propor uma sugestão técnica genérica, sem relatos pessoais. Nada será enviado automaticamente: o participante precisa ver e aprovar o texto exato, e a integração de envio ainda precisa ser verificada. Nunca publique conteúdo da sessão em issues.
+
+**Status:** versão de proposta em PR; não distribuída como versão estável. A compatibilidade com modo voz contínuo e com leitura automática de links varia por assistente e precisa ser testada.
 
 ## Dicas de uso
 
