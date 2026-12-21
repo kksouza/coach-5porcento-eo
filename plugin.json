@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "description": "Coach de check-in por voz ou texto para as Reflexões dos 5% do Fórum Shelters, com desabafo opcional e entrega da ficha.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Bora preencher minha ficha dos 5%",
+          "Modo questionário: me manda o que falta",
+          "Fecha a ficha"
+        ],
+        "developerName": "Shelters",
+        "displayName": "Coach 5% · Shelters",
+        "longDescription": "Prepare sua ficha dos 5% no seu ritmo ou escolha o Modo desabafo para falar livremente. O coach acompanha os campos, explora o aprendizado e preserva suas palavras.",
+        "shortDescription": "Check-in do Fórum Shelters"
+      }
+    }
+  },
+  "name": "coach-5-shelters",
+  "version": "0.3.0"
+}

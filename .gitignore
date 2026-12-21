@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.pdf
+.env*
+ficha-5porcento-*.html
+!ficha-5porcento-template.html

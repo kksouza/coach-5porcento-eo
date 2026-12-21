@@ -1,105 +1,44 @@
 # Coach 5% · Shelters
 
-Um coach de IA para preparar a ficha **Reflexões dos 5%** do Fórum da EO (Entrepreneurs' Organization).
+**Versão 0.3.0 · Piloto**
 
-Você fala solto, de preferência por voz, e o coach faz o papel de um par de Fórum: escuta, devolve a palavra que brilhou, pede a cena, corta o que é 90% e vai atrás do que ficou vazio. No fim, ele entrega a ficha preenchida **com as suas palavras**, pronta para imprimir.
+Para preparar o Fórum, diga **“Bora preencher minha ficha dos 5%”**. Se quiser só falar, diga **“Modo desabafo”**. Você decide o que entra na ficha e o que vai compartilhar.
 
-> Projeto independente, feito por um membro para membros. **Não é material oficial da EO.** A estrutura da ficha é uma adaptação em português das worksheets de Forum Training (© Entrepreneurs' Organization).
+Projeto independente de membros. A ficha adapta as worksheets de Forum Training da Entrepreneurs’ Organization. A EO não publica nem endossa esta versão.
 
----
+## Como usar
 
-## O que tem aqui
+Escolha uma conversa privada por encontro. Fale do que mais mexeu com você desde o último Fórum, em qualquer ordem. O coach acompanha Trabalho, Família e Pessoal. Ele pergunta o que aconteceu, como você se sentiu e o que aprendeu sobre si. Se entender errado, corrija com suas palavras.
 
-| Arquivo | Para que serve |
-|---|---|
-| `instrucoes-coach-5porcento.md` | As instruções do coach: postura, fases, modo questionário, fechamento. É o "cérebro" do agente. |
-| `ficha-5porcento-template.html` | A ficha em branco. O coach preenche e devolve este arquivo. Abre em qualquer navegador e imprime em A4. |
-| `README.md` | Este manual. |
+| Diga | O que acontece |
+| --- | --- |
+| Tenho 15 minutos | O coach reduz perguntas secundárias e prioriza as três áreas. |
+| Modo desabafo | A preparação pausa. Você pode começar assim mesmo sem ficha. |
+| Pronto | Ao terminar o desabafo, você recebe os trechos organizados e escolhe entre aprofundar ou encerrar. |
+| Só quero parar | A conversa termina sem resumo. |
+| O que falta? ou Modo questionário | Você recebe uma lista numerada de lacunas e pode responder por número. |
+| Volta para a significância | O coach retoma o que você aprendeu sobre si. |
+| Regras | O coach retoma a postura combinada sem perder as respostas. |
+| Fecha a ficha ou Preciso entrar no Fórum | Você recebe o HTML com o que já confirmou. Os campos restantes ficam em branco. |
 
----
+**Voz.** Fale à vontade. Para ditar, use o microfone do campo de texto em blocos curtos. A conversa por voz contínua também é uma opção. O comportamento diante de pausas e o acesso a arquivos variam por plataforma. Se a voz interromper ou não entregar o documento, volte ao texto na mesma conversa e diga “Fecha a ficha”. Confira se o contexto foi preservado.
 
-## Como funciona a sessão
+**Entrega.** Abra o HTML no navegador e use Imprimir para salvar em PDF ou imprimir em A4. A quantidade de páginas depende das respostas. Se receber código, salve o conteúdo do bloco em UTF-8 com extensão .html. Confira a ficha antes de compartilhar.
 
-1. **Abertura.** O coach pede seu nome e a data do último encontro do Fórum. Depois faz uma única pergunta: *"O que está mais vivo em você?"*
-2. **Garimpo.** Você fala; ele responde com **uma** pergunta por vez. Devolve a palavra carregada, pede a cena concreta, aponta quando é pensamento e não sentimento, ou quando é 90%.
-3. **Varredura.** Quando o fluxo seca, ele mostra o placar da ficha (✅ preenchido / 🟡 raso / ⬜ vazio) e vai atrás dos buracos: casamento, filhos, pais, sócios, clientes, dinheiro, corpo, amizades, propósito…
-4. **Manchetes e prioridade.** Ranking 1-2-3 entre Trabalho, Família e Pessoal e uma manchete de 3 a 5 palavras para cada área.
-5. **Fecha a ficha.** Ele gera o arquivo `.html` preenchido e lista o que ficou raso ou vazio.
+## Instalação individual
 
-O coach **não dá conselho, não interpreta e não escreve a significância por você**. A ficha chega ao Fórum crua, para o grupo ressoar ao vivo.
+- **Plugin instalado** — selecione Coach 5% · Shelters na sua conta e inicie uma nova conversa.
+- **Projeto ou chat** — use o conteúdo de `instrucoes-coach-5porcento.md` como instruções e anexe `ficha-5porcento-template.html`. Dentro do pacote, a cópia das instruções tem extensão `.txt`. Se o assistente não aceitar projetos, anexe o modelo e cole as instruções no início da conversa.
+- **Pacote** — na raiz do repositório, com Python 3.10 ou superior, rode `python3 scripts/pacote.py`. Importe o ZIP gerado em um ambiente compatível. O ZIP automático de código-fonte do GitHub requer essa etapa. O pacote inclui os manifestos, instruções, manual, ficha em branco e o gerador local opcional.
 
-### Comandos úteis
+## Privacidade
 
-| Você digita | O que acontece |
-|---|---|
-| `Bora preencher minha ficha dos 5%` | Começa a sessão. |
-| `Modo questionário` | Ele manda, numa mensagem só, a lista numerada do que falta. Você responde pelo número. Ótimo para quem está sem tempo. |
-| `Fecha a ficha` | Gera a ficha final. |
-| `Modo desabafo` | Escuta livre, sem garimpo; diga `pronto` para organizar suas palavras e decidir se quer aprofundar. |
-| `Regras` | Se ele começar a interpretar ou fazer várias perguntas de uma vez, isto o coloca de volta nos trilhos. |
+Use sua própria conta e confira as configurações de histórico, retenção e treinamento. A ficha é pessoal. O pacote não contém conexão de envio nem centraliza relatos. O serviço onde você conversa aplica suas próprias regras de armazenamento. O coach não substitui atendimento profissional.
 
----
+O feedback após a ficha é opcional. Uma proposta técnica deve deixar de fora nomes, falas, episódios, fichas e outros elementos identificáveis. Revise o texto e o destino antes de confirmar. O envio nesta versão é manual. O fluxo Google Forms → Apps Script → GitHub Issues depende de validação separada. Não publique material de sessão em issues, inclusive em repositórios privados.
 
-## Instalação
+## Manutenção no repositório
 
-Escolha **um** dos caminhos. Todos usam os mesmos dois arquivos.
+A fonte das regras é `instrucoes-coach-5porcento.md`. O empacotador gera SKILL.md e a cópia em texto a partir dela. O manifesto público omite os dados pessoais de autoria. Ao atualizar uma instalação privada, preserve os metadados de autoria e os comandos iniciais dessa instalação.
 
-### Opção A — Plugin no ChatGPT (recomendada)
-
-Precisa de plano pago do ChatGPT e uso no computador para criar (depois funciona também no celular).
-
-1. Baixe este repositório: botão verde **Code → Download ZIP**, e descompacte.
-2. No ChatGPT, vá em **Plugins → + → Criar plugin**. Abre o *Plugin Creator*.
-3. Escreva: *"Crie um plugin chamado Coach 5% · Shelters, privado, para uso pessoal."*
-4. Anexe os dois arquivos: `instrucoes-coach-5porcento.md` e `ficha-5porcento-template.html`. Diga: *"O .md são as instruções, use integralmente sem reescrever. O .html é o arquivo de conhecimento."*
-5. Sugestões iniciais (o plugin aceita até 3): `Bora preencher minha ficha dos 5%`, `Modo questionário: me manda o que falta`, `Fecha a ficha`.
-6. Confira a prévia que ele mostrar e aprove.
-
-### Opção B — Projeto no ChatGPT ou no Claude
-
-Funciona em qualquer plano que tenha **Projetos**.
-
-1. Crie um projeto chamado *Coach 5% · Shelters*.
-2. Cole o conteúdo de `instrucoes-coach-5porcento.md` nas **instruções do projeto**.
-3. Suba `ficha-5porcento-template.html` como **arquivo do projeto**.
-4. Abra um chat novo dentro do projeto a cada ficha e escreva *"Bora preencher minha ficha dos 5%"*.
-
-### Opção C — Chat comum (sem instalar nada)
-
-1. Abra um chat novo.
-2. Anexe `ficha-5porcento-template.html`.
-3. Cole todo o conteúdo de `instrucoes-coach-5porcento.md` como primeira mensagem e envie.
-
----
-
-## Piloto do Modo desabafo e feedback
-
-Para testar, use as instruções desta branch em um projeto ou chat com acesso ao template HTML. Diga `Modo desabafo`, fale sem obrigação de estruturar e encerre com `pronto`. O coach organizará o material sem interpretar e perguntará se deseja retomar o garimpo.
-
-Após a ficha, o feedback é opcional. O coach pode propor uma sugestão técnica genérica, sem relatos pessoais. Nada será enviado automaticamente: o participante precisa ver e aprovar o texto exato, e a integração de envio ainda precisa ser verificada. Nunca publique conteúdo da sessão em issues.
-
-**Status:** versão de proposta em PR; não distribuída como versão estável. A compatibilidade com modo voz contínuo e com leitura automática de links varia por assistente e precisa ser testada.
-
-## Dicas de uso
-
-- **Fale, não digite.** Use o **microfone do campo de texto** (ditado). A fala solta, com ida e volta, é o melhor material. Fale em blocos curtos: se despejar dez minutos de uma vez, ele escolhe um ponto e o resto se perde.
-- **Evite o "modo voz" (conversa falada contínua)**, aquele em que a IA responde em áudio. Nele o coach tende a perder as regras e não gera o arquivo da ficha.
-- **Um chat novo por ficha**, para não misturar uma semana com a outra.
-- **Imprimir:** abra o `.html` no navegador → `Ctrl+P` / `Cmd+P` → Salvar como PDF ou imprimir. O layout já está em A4.
-- Se ele devolver o código em vez do arquivo, copie o código, salve como `ficha.html` e abra no navegador.
-
----
-
-## Confidencialidade
-
-O que você fala na sessão é material de Fórum. Algumas recomendações:
-
-- Desligue o uso das suas conversas para treinar modelos (ChatGPT: **Configurações → Controles de dados → "Melhorar o modelo para todos"**). Em plugins e GPTs há também a opção *"Use dados de conversas para aprimorar nossos modelos"* — deixe desmarcada.
-- Não compartilhe o link da conversa nem a ficha preenchida fora do Fórum.
-- Este repositório contém **só** as instruções e a ficha em branco. Nenhuma ficha preenchida deve ser enviada para cá.
-
----
-
-## Contribuir
-
-Sugestões de ajuste nas perguntas, nas fases ou na ficha são bem-vindas: abra uma *issue* ou um *pull request*. Mantenha o espírito: **sem conselho, sem interpretação, as palavras do membro.**
+Rode `python3 -B -m unittest discover -s tests -v` e siga `tests/conversas.md` para conferir o comportamento. Consulte `PRIVACIDADE.md` antes de contribuir. Use somente dados inventados em testes. O código de preenchimento recebe um dicionário em memória, sem rede, e devolve o HTML. As chaves aceitas estão em `scripts/ficha.py`.
