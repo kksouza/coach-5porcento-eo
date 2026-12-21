@@ -1,0 +1,23 @@
+name: Publicar Coach 5% 0.3.0
+on:
+  push:
+    branches: ['release/0.3.0']
+    paths: ['coach-5-shelters-0.3.0.zip']
+permissions:
+  contents: write
+jobs:
+  publicar:
+    if: github.repository == 'kksouza/coach-5porcento-eo' && github.ref == 'refs/heads/release/0.3.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verificar o ZIP aprovado e publicar o piloto
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: kksouza/coach-5porcento-eo
+        run: |
+          set -euo pipefail
+          gh api "repos/$GH_REPO/contents/coach-5-shelters-0.3.0.zip?ref=$GITHUB_SHA" --jq .content | base64 -d > coach-5-shelters-0.3.0.zip
+          echo 'e8fa3622179a6afe8c59707b6bb84c27dfdae930f03a7f20f0f52870465031a4  coach-5-shelters-0.3.0.zip' | sha256sum -c -
+          gh api "repos/$GH_REPO/contents/RELEASE.md?ref=$GITHUB_SHA" --jq .content | base64 -d > RELEASE.md
+          gh release create v0.3.0 coach-5-shelters-0.3.0.zip --target b7d9c3df2f489d835c8415b0b065960ee290b98a --title 'Coach 5% · Shelters 0.3.0' --notes-file RELEASE.md --prerelease
